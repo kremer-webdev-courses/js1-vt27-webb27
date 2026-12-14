@@ -57,5 +57,5 @@ npm run dev
 | 15 | Klasser, TypeScript-grunder & handledning |
 | 16 | Kodtestning, publicering & handledning |
 | 17–18 | Redovisning och komplettering (ingen lektionskod) |
-| 19 | Repetition: arraymetoder, DOM & rendering |
-| 20 | Repetition: fetch, felhantering & TypeScript |
+| 19 | GitHub: repo, commit, push & README |
+| 20 | Portfolio: visa projekt & publicera |
