@@ -54,7 +54,8 @@ npm run dev
 | 12 | API & fetch |
 | 13 | Väderappen: API-nyckel, query-parametrar & moduler |
 | 14 | Väderappen klar, felsökning & projektstart |
-| 15 | Klasser & TypeScript-grunder |
+| 15 | Klasser, TypeScript-grunder & handledning |
 | 16 | Kodtestning, publicering & handledning |
-| 17–19 | Handledning, redovisning och komplettering (ingen lektionskod) |
-| 20 | Repetition av kursen |
+| 17–18 | Redovisning och komplettering (ingen lektionskod) |
+| 19 | Repetition: arraymetoder, DOM & rendering |
+| 20 | Repetition: fetch, felhantering & TypeScript |
